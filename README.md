@@ -2,8 +2,8 @@
 
 A lightweight **Top-Down 2D Pixel** Android sandbox game built with **Native Kotlin + Android `SurfaceView`/`Canvas`** (zero Flutter/Dart, under 1 MB APK!).
 
-## Download APK
-Grab the latest standalone `.apk` directly from the **Releases** tab — no `.zip` to unpack!
+## Download APK (Direct 1-Tap — No Zip!)
+- **[Download PixelLaw2D-v0.1.apk (897 KB)](https://github.com/SirHOANG/PixelLaw2D/raw/main/PixelLaw2D-v0.1.apk)** — tap on Android 7.0+ to download and install directly!
 
 ## Highlights (`v0.1.0`)
 - **Unlimited Stack Inventory** (no `64 / 64 / 64` cap — hold `192`, `10K+`, etc. in **1 slot**)
